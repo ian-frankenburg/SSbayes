@@ -1,5 +1,5 @@
 # SSbayes Overview
-This repository contains a minimally lightweight implementation of various Bayesian state-space or dynamic linear models. There are three core functions located within the ```src``` directory. To briefly elucidate the models implemented:
+This repository contains a minimally lightweight implementation of various Bayesian state-space or dynamic linear models. There are three core functions located within the ```src``` directory. The models implemented:
 
 1. ```discountDLM.cpp``` implements a Bayesian dynamic linear model, with the time-varying dispersion parameters specified by way of discount factors (see [ch. 6](https://link.springer.com/book/10.1007/b98971))
 
